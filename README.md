@@ -55,3 +55,5 @@ Use code with caution.
 3. Launch Jupyter Notebook and open the files in the notebooks/ folder:bash
 jupyter notebook
 Use code with caution.
+
+<img width="1361" height="736" alt="sales dashboard" src="https://github.com/user-attachments/assets/a86dc9bf-598c-4254-aa05-5b01321b73de" />
